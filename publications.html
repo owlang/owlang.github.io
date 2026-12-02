@@ -30,8 +30,11 @@ title: Publications
 
   <!-- Publications Tab Content -->
   <div class="tab-content active" id="publications-tab">
-    <!-- {% assign sorted_pubs = site.data.manuscripts | sort: 'year' | reverse %} -->
-    <!-- {% assign grouped_pubs = sorted_pubs | group_by: 'year' %} -->
+    {% comment %}
+      {% assign sorted_pubs = site.data.manuscripts | sort: 'year' | reverse %}
+      {% assign grouped_pubs = sorted_pubs | group_by: 'year' %}
+    {% endcomment %}
+
     {% assign grouped_pubs = site.data.manuscripts | group_by: 'year' %}
 
     {% for year_group in grouped_pubs %}
