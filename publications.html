@@ -30,9 +30,10 @@ title: Publications
 
   <!-- Publications Tab Content -->
   <div class="tab-content active" id="publications-tab">
-    {% assign sorted_pubs = site.data.manuscripts | sort: 'year' | reverse %}
-    {% assign grouped_pubs = sorted_pubs | group_by: 'year' %}
-    
+    <!-- {% assign sorted_pubs = site.data.manuscripts | sort: 'year' | reverse %} -->
+    <!-- {% assign grouped_pubs = sorted_pubs | group_by: 'year' %} -->
+    {% assign grouped_pubs = site.data.manuscripts | group_by: 'year' %}
+
     {% for year_group in grouped_pubs %}
     <div class="year-group">
       <h3 class="year-header">{{ year_group.name }}</h3>
