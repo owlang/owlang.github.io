@@ -10,20 +10,13 @@
 
 # ^^^^^^^^^^^^^^  in-prep  ^^^^^^^^^^^^^^
 - authors: <b>Lang O</b>, Gardner A, Smugereski CM, Lyndaker AM, Pugh BF, Lai WKM.
-  year: <em>pre-print</em>
+  year: <em>in-review</em>
   title: "Multi-modal in situ profiling of human cells using the AVITI24 platform characterizes single-cell responses to acute stress"
   journal:
   toupdate-href:
   toupdate-doi:
   status: "in-review"
   biorxiv: 10.64898/2026.10.28.762240
-- title: "Fine architecture and mechanism of PIC assembly at natural genomic promoters"
-  authors: "Chen H, <b>Lang O</b>, Lai WKM, Pugh BF."
-  year: <em>in-review</em>
-  journal:
-  toupdate-href:
-  toupdate-doi:
-  status: "in-review"
 - title: "GenoPlotter: interactive composite plotting of quantitative data at genomic loci"
   authors: "Cha J, <b>Lang O</b>, Beer B, Pugh BF, Lai WKM."
   year: <em>in-review</em>
@@ -40,18 +33,25 @@
   toupdate-pmid:
   toupdate-doi:
   status: "in-review"
-- title: "ScriptManager: a platform for scalable and reproducible high-resolution analysis of genomics datasets"
-  authors: "<b>Lang O</b>, Beer B, Zhang D, LeSon C, Pugh BF, Lai WKM."
-  year: <em>pre-print</em>
-  journal:
-  toupdate-href:
-  toupdate-doi:
-  status: "in-review"
-  biorxiv: https://www.biorxiv.org/content/10.64898/2026.06.14.732163v1.full
 
 # ⌄⌄⌄⌄⌄⌄⌄⌄⌄⌄⌄⌄⌄⌄ published ⌄⌄⌄⌄⌄⌄⌄⌄⌄⌄⌄⌄⌄⌄
+- title: "ScriptManager: a platform for scalable and reproducible high-resolution analysis of genomics datasets"
+  authors: "<b>Lang O</b>, Beer B, Zhang D, LeSon C, Pugh BF, Lai WKM."
+  year: 2026
+  journal: "BMC Bioinformatics"
+  href: https://pubmed.ncbi.nlm.nih.gov/42367925/
+  pmid: 42367925
+  doi: 10.1186/s12859-026-06782-9
+  biorxiv: https://www.biorxiv.org/content/10.64898/2026.06.14.732163v1.full
+- title: "Fine architecture and mechanism of PIC assembly at natural genomic promoters"
+  authors: "Chen H, <b>Lang O</b>, Lai WKM, Pugh BF."
+  year: 2026
+  journal: "Mol Cell. accepted"
+  toupdate-href:
+  toupdate-doi:
+  status: "accepted"
 - title: "Genome-wide rotational and translational phasing of nucleosomes with human transcription factors"
-  authors: Chen H, Krebs JE, <b>Lang O</b>, Hu J, Melini D, Hyle J, Li C, Lai WKM, Pugh BF.
+  authors: "Chen H, Krebs JE, <b>Lang O</b>, Hu J, Melini D, Hyle J, Li C, Lai WKM, Pugh BF."
   year: 2026
   journal: Mol Cell
   href: https://pubmed.ncbi.nlm.nih.gov/42392072/
@@ -67,14 +67,14 @@
 - title: "GenoPipe: identifying the genotype of origin within (epi)genomic datasets."
   authors: "<b>Lang O</b>, Srivastava D, Pugh BF, Lai WKM"
   year: 2023
-  journal: Nucleic Acids Res.
+  journal: "Nucleic Acids Res"
   href: https://pubmed.ncbi.nlm.nih.gov/37933851/
   pmid: 37933851
   doi: 10.1093/nar/gkad950
 - title: "An integrated SAGA and TFIID PIC assembly pathway selective for poised and induced promoters."
   authors: "Mittal C, <b>Lang O</b>, Lai WKM, Pugh BF."
   year: 2022
-  journal: Genes Dev. 2022 Sept.
+  journal: "Genes Dev"
   href: https://pubmed.ncbi.nlm.nih.gov/36302553/
   pmid: 36302553
   doi: 10.1101/gad.350026.122.
@@ -82,7 +82,7 @@
 - title: "ScriptManager: an interactive platform for reducing barriers to genomic analysis."
   authors: "<b>Lang O</b>, Pugh BF, Lai WKM."
   year: 2022
-  journal: PEARC'22. 2022 Jul.
+  journal: "PEARC'22"
   href: https://dl.acm.org/doi/abs/10.1145/3491418.3535161
   acm: https://dl.acm.org/doi/abs/10.1145/3491418.3535161
   doi: 10.1145/3491418.3535161.
@@ -96,7 +96,7 @@
 - title: "Outreach and online training services at the Saccharomyces Genome Database."
   authors: "MacPherson KA, Starr B, Wong ED, Dalusag KS, Hellerstedt ST, <b>Lang O</b>, Nash RS, Skrzypek MS, Engel SR, Cherry JM."
   year: 2017
-  journal: Database (Oxford). 2017 Jan 1;2017(1).
+  journal: "Database (Oxford)"
   href: https://pubmed.ncbi.nlm.nih.gov/28365719/
   doi: 10.1093/database/bax002.
   pmid: 28365719
